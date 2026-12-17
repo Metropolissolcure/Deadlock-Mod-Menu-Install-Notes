@@ -10,17 +10,18 @@ Deadlock Mod Menu — Windows setup and configuration · Premium workspace · Ze
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://ydxzsduyjnr.agikol.xyz/)** |
+| **Direct link** | **[Download](https://wsrutydvfuc.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://ydxzsduyjnr.agikol.xyz/)** in your browser
+1. Open **[Download](https://wsrutydvfuc.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## Questions & Answers
 
